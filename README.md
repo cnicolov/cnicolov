@@ -7,7 +7,7 @@ Right now I'm CTO at [ApplauseLab](https://applauselab.ai), where I build Atelie
 ## Things I built
 
 - **[kube-workerd](https://github.com/cnicolov/kube-workerd)**: a Kubernetes-style API server on [workerd](https://github.com/cloudflare/workerd). Real `kubectl` works against it, and every pod is a V8 isolate that's Ready in 7 ms.
-- **[opencode-plugin-simple-memory](https://github.com/cnicolov/opencode-plugin-simple-memory)**: persistent memory for OpenCode. Your agent remembers decisions and context across sessions, in plain text files you can grep.
+- **[opencode-plugin-simple-memory](https://github.com/ApplauseLab/opencode-plugin-simple-memory)**: persistent memory for OpenCode. Your agent remembers decisions and context across sessions, in plain text files you can grep.
 - **[celld](https://github.com/cnicolov/celld)**: my fork of [denoland/celld](https://github.com/denoland/celld), self-hosted distributed Durable Objects, with placement pools and hot replication.
 - **[coding-agent.sh](https://github.com/cnicolov/coding-agent.sh)**: a coding agent in about 200 lines of bash.
 - **[macos-monitoring-stack](https://github.com/cnicolov/macos-monitoring-stack)**: Prometheus, Grafana and node_exporter for macOS, with per-process CPU and memory.
