@@ -1,33 +1,24 @@
 # Kristiyan Nikolov
 
-Platform engineer and fractional CTO. I build the infrastructure under products and stay close enough to it to be on call.
+Engineer. I build things and sometimes write about them at [kristiyan.io](https://kristiyan.io).
 
-The writing lives at [kristiyan.io](https://kristiyan.io); the code lives here.
+Right now I'm CTO at [ApplauseLab](https://applauselab.ai), where I build Atelier. Before that, developer platforms at Telerik and Progress.
 
-## Now
+## Things I built
 
-Fractional CTO at ApplauseLab, where I build Atelier — a collaborative runtime for shared AI coding sessions — and at xHeal, a wellness app that builds a personal health Digital Twin.
-
-Previously I worked on developer platforms at Telerik and Progress.
-
-## Projects
-
-- **[kube-workerd](https://github.com/cnicolov/kube-workerd)** — a Kubernetes-style API server and node agent on [workerd](https://github.com/cloudflare/workerd). Real `kubectl` works against it; a pod is an isolate.
-- **[celld](https://github.com/cnicolov/celld)** — a maintained fork of [denoland/celld](https://github.com/denoland/celld), self-hosted distributed Durable Objects, with cell placement pools and hot replication.
-- **[macos-monitoring-stack](https://github.com/cnicolov/macos-monitoring-stack)** — local Prometheus, Grafana and node_exporter for macOS, with per-process CPU and memory attribution.
-- **[opencode-project-tabs](https://github.com/cnicolov/opencode-project-tabs)** — an OpenCode TUI plugin that groups session tabs by project and shows when each was last active.
-- **[coding-agent.sh](https://github.com/cnicolov/coding-agent.sh)** — a minimal AI coding agent in roughly 200 lines of bash.
+- **[kube-workerd](https://github.com/cnicolov/kube-workerd)**: a Kubernetes-style API server on [workerd](https://github.com/cloudflare/workerd). Real `kubectl` works against it, and every pod is a V8 isolate that's Ready in 7 ms.
+- **[opencode-plugin-simple-memory](https://github.com/cnicolov/opencode-plugin-simple-memory)**: persistent memory for OpenCode. Your agent remembers decisions and context across sessions, in plain text files you can grep.
+- **[celld](https://github.com/cnicolov/celld)**: my fork of [denoland/celld](https://github.com/denoland/celld), self-hosted distributed Durable Objects, with placement pools and hot replication.
+- **[coding-agent.sh](https://github.com/cnicolov/coding-agent.sh)**: a coding agent in about 200 lines of bash.
+- **[macos-monitoring-stack](https://github.com/cnicolov/macos-monitoring-stack)**: Prometheus, Grafana and node_exporter for macOS, with per-process CPU and memory.
+- **[opencode-project-tabs](https://github.com/cnicolov/opencode-project-tabs)**: groups OpenCode session tabs by project.
 
 ## Writing
 
-- [kubectl, but the pod is an isolate](https://kristiyan.io/posts/kubectl-but-the-pod-is-an-isolate/) — putting a Kubernetes-style API server on workerd and finding out how much of Kubernetes is just the API.
+- [Instant Kubernetes pods with workerd](https://kristiyan.io/posts/kube-workerd/): how much of Kubernetes is just the API.
 
-I write about Kubernetes, AI agents, and running both in production. New posts go out over [RSS](https://kristiyan.io/rss.xml).
+New posts by email at [newsletter.kristiyan.io](https://newsletter.kristiyan.io), or [RSS](https://kristiyan.io/rss.xml).
 
-## Links
+## Elsewhere
 
-- [kristiyan.io](https://kristiyan.io)
-- [RSS](https://kristiyan.io/rss.xml)
-- [X](https://x.com/kristiyan_io)
-- [dev.to](https://dev.to/kristiyan_io)
-- [Substack](https://kristiyanio.substack.com)
+[kristiyan.io](https://kristiyan.io) · [X](https://x.com/kristiyan_io) · [LinkedIn](https://www.linkedin.com/in/kristiyan-io/) · [dev.to](https://dev.to/kristiyan_io)
